@@ -55,6 +55,15 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "2.3.0",
+          "update_link": "https://nefe1964.github.io/thunderbird/copia-gmail/copia-gmail-2.3.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
